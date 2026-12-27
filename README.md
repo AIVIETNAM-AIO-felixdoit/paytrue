@@ -10,6 +10,8 @@
 ![Muse Spark](https://img.shields.io/badge/Muse_Spark-1.3-b92d1b?logo=meta)
 
 - **[Live demo](https://paytrue-six.vercel.app)**: runs in the browser, no account, fictional sample papers included
+- **[Demo video](https://youtu.be/EOR1EEHrd0g)** (1 min 28 s)
+- **[Devpost submission](https://devpost.com/software/z-g09ric)**: write-up and gallery
 - Built for **AI for Humanity** (Global Innovation League, Devpost, December 2026)
 - Category: AI for Social Good, AI agent
 
