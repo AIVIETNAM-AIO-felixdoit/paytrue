@@ -1,0 +1,16 @@
+@import "tailwindcss";
+:root { --desk:#d6e0e4; --ink:#15232b; --soft:#4d606a; --line:#b3c2c9; --red:#b92d1b; --green:#17694a; --yellow:#f7e38d; --pink:#f6cfd3; --sheet:#fdfefe; }
+@theme inline {
+  --color-desk:var(--desk); --color-ink:var(--ink); --color-soft:var(--soft); --color-line:var(--line);
+  --color-red:var(--red); --color-green:var(--green); --color-yellow:var(--yellow); --color-pink:var(--pink); --color-sheet:var(--sheet);
+  --font-sans:var(--font-ui); --font-mono:var(--font-doc);
+}
+body { background:var(--desk); color:var(--ink); font-family:var(--font-ui),sans-serif; }
+.sheet { box-shadow:0 1px 0 #fff inset,0 10px 24px -14px rgb(21 35 43 / .45); }
+.perf { background-image:radial-gradient(circle at 6px 0,var(--desk) 4px,transparent 4.5px); background-size:12px 8px; background-repeat:repeat-x; }
+mark { background:linear-gradient(transparent 8%,#ffd84d 8% 92%,transparent 92%); color:inherit; animation:marker .7s cubic-bezier(.2,.7,.2,1) both; background-repeat:no-repeat; }
+mark.bad { background-image:linear-gradient(transparent 8%,#ffb3a6 8% 92%,transparent 92%); }
+@keyframes marker { from { background-size:0 100% } to { background-size:100% 100% } }
+:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+button { cursor:pointer } button:disabled { cursor:default }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms!important; transition-duration:.01ms!important } }
